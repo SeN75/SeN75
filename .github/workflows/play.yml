@@ -1,0 +1,43 @@
+# Guestbook signatures and tic-tac-toe moves arrive as issues. One at a time, so moves never clash.
+name: play
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: play
+  cancel-in-progress: false
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'guestbook:') || startsWith(github.event.issue.title, 'ttt:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # issue text goes in through env only, never into the shell command itself
+      - run: node scripts/play.mjs
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+      - name: commit
+        run: |
+          git config user.name "salehos-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data
+          if ! git diff --cached --quiet; then
+            git commit -m "play: ${ISSUE_USER}"
+            git pull --rebase -q && git push
+          fi
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+      - name: reply and close
+        run: |
+          [ -f .reply.md ] && gh issue comment "$NUMBER" --body-file .reply.md
+          gh issue close "$NUMBER"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ github.event.issue.number }}
