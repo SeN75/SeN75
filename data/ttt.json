@@ -1,22 +1,24 @@
 {
   "board": [
+    "O",
     "",
     "",
     "",
-    "",
-    "",
+    "X",
     "",
     "",
     "",
     ""
   ],
   "over": false,
-  "message": "Pick any cell to start. You are X.",
+  "message": "Last move by @SeN75. Your turn: you are X.",
   "stats": {
     "games": 0,
     "x": 0,
     "o": 0,
     "draw": 0
   },
-  "players": []
+  "players": [
+    "SeN75"
+  ]
 }
