@@ -9,7 +9,7 @@ My portfolio runs as a small desktop OS, **SalehOS**. Boot it at [salehalsaggaf.
 <img src="assets/stats.svg?v=tg1" width="100%" alt="GitHub activity for the last year: commits, contributions, streak, repos and top languages">
 
 <!-- GUESTBOOK:START -->
-<a href="https://github.com/SeN75/SeN75/issues/new?title=guestbook%3A%20sign&body=Press%20%22Create%22%20and%20your%20handle%20goes%20into%20the%20SalehOS%20guestbook.%20No%20need%20to%20write%20anything."><img src="assets/guestbook.svg?v=mxweg57b" width="100%" alt="SalehOS guestbook, 0 visitors signed. Click to sign."></a>
+<a href="https://github.com/SeN75/SeN75/issues/new?title=guestbook%3A%20sign&body=Press%20%22Create%22%20and%20your%20handle%20goes%20into%20the%20SalehOS%20guestbook.%20No%20need%20to%20write%20anything."><img src="assets/guestbook.svg?v=mxwegunb" width="100%" alt="SalehOS guestbook, 1 visitors signed. Click to sign."></a>
 <p align="center"><a href="https://github.com/SeN75/SeN75/issues/new?title=guestbook%3A%20sign&body=Press%20%22Create%22%20and%20your%20handle%20goes%20into%20the%20SalehOS%20guestbook.%20No%20need%20to%20write%20anything."><img src="assets/btn-sign.svg" height="44" alt="Sign the guestbook"></a></p>
 <!-- GUESTBOOK:END -->
 
