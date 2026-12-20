@@ -1,8 +1,12 @@
+<a href="https://salehalsaggaf.me"><img src="assets/banner.gif" width="100%" alt="Saleh Al Saggaf, Senior Software Engineer and Team Lead. salehalsaggaf.me"></a>
+
 <a href="https://salehalsaggaf.me"><img src="assets/header.svg" width="100%" alt="about-me.exe. Saleh Al Saggaf, Senior Software Engineer &amp; Team Lead, Jeddah, Saudi Arabia. Senior Software Engineer &amp; Team Lead with 8+ years of experience specializing in front-end development, scalable architectures, and UX-driven applications. Proven ability to lead teams, deliver high-quality products, and align business goals with technical solutions. Strong expertise in Angular, Next.js, and monorepo architectures, with a focus on performance, usability, and system design."></a>
 
 My portfolio runs as a small desktop OS, **SalehOS**. Boot it at [salehalsaggaf.me](https://salehalsaggaf.me).
 
 <img src="assets/stack.svg" width="100%" alt="stack.cfg. Frontend: Angular, Nx, NgRx, Next.js, Tailwind CSS. Backend: Node.js, NestJS, Firebase, PostgreSQL. Mobile and design: Flutter, Figma.">
+
+<img src="assets/stats.svg" width="100%" alt="GitHub activity for the last year: commits, contributions, streak, repos and top languages">
 
 <a href="https://salehalsaggaf.me/portfolio/warshaplus/"><img src="assets/project-warshaplus.svg" width="100%" alt="projects/warshaplus. Warshaplus: Senior Software Engineer, Team Lead, 03/2021 to present. Owned end-to-end delivery, established an Nx monorepo, led Insurance v3 and v4, and shipped live products with a shared design system. Live platforms: Warshaplus, Taqdeer, Parts. Stack: Angular, Nx, Design System."></a>
 
