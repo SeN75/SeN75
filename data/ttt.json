@@ -6,15 +6,15 @@
     "X",
     "X",
     "O",
-    "",
+    "X",
     "O",
     "X"
   ],
-  "over": false,
-  "message": "Last move by @SeN75. Your turn: you are X.",
+  "over": true,
+  "message": "@SeN75 beat SalehOS. New game: pick any cell.",
   "stats": {
-    "games": 0,
-    "x": 0,
+    "games": 1,
+    "x": 1,
     "o": 0,
     "draw": 0
   },
