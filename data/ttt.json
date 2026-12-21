@@ -1,17 +1,17 @@
 {
   "board": [
+    "",
+    "",
+    "",
+    "",
     "O",
-    "O",
-    "X",
-    "X",
-    "X",
-    "O",
-    "X",
-    "O",
+    "",
+    "",
+    "",
     "X"
   ],
-  "over": true,
-  "message": "@SeN75 beat SalehOS. New game: pick any cell.",
+  "over": false,
+  "message": "Last move by @SeN75. Your turn: you are X.",
   "stats": {
     "games": 1,
     "x": 1,
