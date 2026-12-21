@@ -16,7 +16,7 @@ My portfolio runs as a small desktop OS, **SalehOS**. Boot it at [salehalsaggaf.
 <!-- TTT:START -->
 <p align="center"><img src="assets/ttt/head.svg" width="300" alt="tictactoe.exe: you are X, SalehOS is O"></p>
 <p align="center">
-<img src="assets/ttt/o.svg" width="88" alt="O"><a href="https://github.com/SeN75/SeN75/issues/new?title=ttt%3A%20move%201&body=Press%20%22Create%22%20to%20play.%20SalehOS%20answers%20in%20about%20a%20minute."><img src="assets/ttt/e.svg" width="88" alt="empty cell 1"></a><a href="https://github.com/SeN75/SeN75/issues/new?title=ttt%3A%20move%202&body=Press%20%22Create%22%20to%20play.%20SalehOS%20answers%20in%20about%20a%20minute."><img src="assets/ttt/e.svg" width="88" alt="empty cell 2"></a><br>
+<img src="assets/ttt/o.svg" width="88" alt="O"><img src="assets/ttt/o.svg" width="88" alt="O"><img src="assets/ttt/x.svg" width="88" alt="X"><br>
 <a href="https://github.com/SeN75/SeN75/issues/new?title=ttt%3A%20move%203&body=Press%20%22Create%22%20to%20play.%20SalehOS%20answers%20in%20about%20a%20minute."><img src="assets/ttt/e.svg" width="88" alt="empty cell 3"></a><img src="assets/ttt/x.svg" width="88" alt="X"><a href="https://github.com/SeN75/SeN75/issues/new?title=ttt%3A%20move%205&body=Press%20%22Create%22%20to%20play.%20SalehOS%20answers%20in%20about%20a%20minute."><img src="assets/ttt/e.svg" width="88" alt="empty cell 5"></a><br>
 <a href="https://github.com/SeN75/SeN75/issues/new?title=ttt%3A%20move%206&body=Press%20%22Create%22%20to%20play.%20SalehOS%20answers%20in%20about%20a%20minute."><img src="assets/ttt/e.svg" width="88" alt="empty cell 6"></a><img src="assets/ttt/o.svg" width="88" alt="O"><img src="assets/ttt/x.svg" width="88" alt="X">
 </p>
